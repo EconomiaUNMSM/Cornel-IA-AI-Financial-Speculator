@@ -1,0 +1,20 @@
+# Entorno de Python
+venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Datos persistentes de usuarios y mercado (Privacidad y Tamaño)
+users/
+data/
+*.db
+*.lancedb
+lancedb_data/
+
+# Streamlit y Logs
+.streamlit/
+*.log
+
+# Otros
+.DS_Store
