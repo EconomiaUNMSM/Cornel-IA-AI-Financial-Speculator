@@ -1,91 +1,93 @@
 # 💎 Cornel-IA Tyxe: AI Financial Speculator
 
-**Tu Especuladora de Confianza.**
+[English](README.md) | [Español](README.es.md) | [Português](README.pt.md) | [中文](README.zh.md)
 
-![Pantalla principal del sistema](assets/pantalla_inicio.png)
+**Your Trusted Speculator.**
 
-Cornel-IA Tyxe no es un simple chatbot; es una **inteligencia artificial financiera de élite** diseñada con una personalidad perspicaz, profesional y ligeramente cínica, al estilo de un gestor de fondos de cobertura (*hedge fund manager*). Su objetivo no es solo responder, sino **entender el mercado**, recordar tus tesis de inversión y desafiar tus ideas con datos.
+![System main screen](assets/pantalla_inicio.png)
+
+Cornel-IA Tyxe is not a simple chatbot; she is an **elite financial artificial intelligence** designed with an insightful, professional, and slightly cynical personality, akin to a *hedge fund manager*. Her goal is not just to answer, but to **understand the market**, remember your investment thesis, and challenge your ideas with data.
 
 ---
 
-## 🧠 Personalidad y Utilidad
-Cornel-IA ha sido entrenada (vía *System Prompting*) para actuar como una analista senior.
-- **Directa y al grano:** No pierde tiempo con saludos vacíos.
-- **Data-Driven:** Si le pides un precio y no puede verificarlo con sus herramientas, te lo dirá. **No alucina precios.**
-- **Memoria de Elefante:** Recuerda tus conversaciones pasadas, tus activos favoritos y cómo ha cambiado tu sentimiento sobre ellos a lo largo del tiempo.
+## 🧠 Personality and Utility
+Cornel-IA has been trained (via *System Prompting*) to act as a senior analyst.
+- **Direct and to the point:** She doesn't waste time with empty greetings.
+- **Data-Driven:** If you ask for a price and she can't verify it with her tools, she'll tell you. **She does not hallucinate prices.**
+- **Elephant Memory:** Remembers your past conversations, your favorite assets, and how your sentiment about them has changed over time.
 
-![Demuestra el soporte multiusario](assets/soporte_multiusuario.png)
+![Demonstrates multi-user support](assets/soporte_multiusuario.png)
 
-## 🚀 Características Principales
+## 🚀 Main Features
 
-### 1. Sistema Multi-Usuario y Memoria Vectorial
-- **Gestión de Sesiones:** Crea múltiples "terminales" (usuarios) y sesiones de chat independientes.
-- **Memoria Semántica (RAG):** Utiliza **LanceDB** para almacenar y recuperar fragmentos de conversaciones pasadas. Cornel-IA puede decirte: *"Hace 3 semanas eras alcista en NVIDIA, ¿qué cambió?"*.
-- **Continuidad:** Analiza la evolución de tus proyecciones y tesis de inversión a lo largo del tiempo.
+### 1. Multi-User System and Vector Memory
+- **Session Management:** Create multiple independent "terminals" (users) and chat sessions.
+- **Semantic Memory (RAG):** Uses **LanceDB** to store and retrieve past conversation snippets. Cornel-IA can tell you: *"3 weeks ago you were bullish on NVIDIA, what changed?"*.
+- **Continuity:** Analyzes the evolution of your projections and investment thesis over time.
 
-### 2. Generador de Gráficos Avanzados
-Cornel-IA genera visualizaciones interactivas directamente en el chat utilizando **Plotly**:
-- **Proyecciones Macroeconómicas:** Gráficos de líneas que muestran el precio actual vs. lo que el mercado descuenta para los próximos 4 trimestres (Q1-Q4). Ejemplo: Commodities, Crecimiento Económico, Tasas de Interés, etc. 
+### 2. Advanced Chart Generator
+Cornel-IA generates interactive visualizations directly in the chat using **Plotly**:
+- **Macroeconomic Projections:** Line charts showing the current price vs. what the market is pricing in for the next 4 quarters (Q1-Q4). Example: Commodities, Economic Growth, Interest Rates, etc.
 
-![Muestra proyeciones económicas](assets/proyecciones_economicas.png)
+![Shows economic projections](assets/proyecciones_economicas.png)
 
-- **Análisis Técnico en Tiempo Real:** Gráficos de velas (Candlestick) con indicadores integrados para análisis de acción de precio. Ejemplo: NVDA, GC=F, QQQ, etc.
+- **Real-Time Technical Analysis:** Candlestick charts with built-in indicators for price action analysis. Example: NVDA, GC=F, QQQ, etc.
 
-![Plot de gráficos de velas en el mismo chat](assets/graficos_velas.png)
+![In-chat candlestick charts](assets/graficos_velas.png)
 
-### 3. Herramientas de Mercado (Toolkit Especializado)
-Cornel-IA no adivina; consulta un arsenal de herramientas técnicas para fundamentar sus reportes:
-- **`check_market_data` & `query_market_db`**: Actúa como el cerebro de datos. Verifica la frescura de la información y ejecuta consultas SQL sobre una base de datos propia que consolida precios actuales, proyecciones trimestrales y señales de sentimiento calculadas algorítmicamente (Trading Economics).
-- **`extraer_noticias_finance`**: Escaneo de alta velocidad de titulares financieros mediante Yahoo Finance. No solo lee noticias, sino que permite a la IA analizar el impacto narrativo en activos específicos.
-- **`plot_technical_chart`**: Motor de graficación avanzada que genera velas japonesas (OHLC) integrando el historial de precios para identificar soportes, resistencias y tendencias visuales.
-- **`obtener_upside_analistas`**: Extrae el consenso de analistas institucionales, proporcionando el "Precio Objetivo" (Target Price) y calculando el porcentaje de retorno esperado (*upside*) vs. el precio actual.
-- **`obtener_analisis_tecnico`**: Recupera indicadores clave (RSI, Medias Móviles, MACD) para dar una lectura cuantitativa del momentum del mercado.
-- **`vision_individual_analyst`**: Capacidad multimodal para que Cornel-IA "vea" y analice gráficos externos o capturas de terminales financieras, interpretando patrones visuales de forma experta.
-- **`leer_expectativas_opciones`**: (Beta) Analiza el mercado de opciones (Put/Call ratios) para inferir dónde están colocando sus apuestas los grandes jugadores respecto a la volatilidad futura.
+### 3. Market Tools (Specialized Toolkit)
+Cornel-IA doesn't guess; she queries an arsenal of technical tools to substantiate her reports:
+- **`check_market_data` & `query_market_db`**: Acts as the data brain. Verifies data freshness and executes SQL queries on a proprietary database that consolidates current prices, quarterly projections, and sentiment signals calculated algorithmically (Trading Economics).
+- **`extraer_noticias_finance`**: High-speed scanning of financial headlines using Yahoo Finance. Not only reads news but allows the AI to analyze the narrative impact on specific assets.
+- **`plot_technical_chart`**: Advanced charting engine that generates Japanese candlesticks (OHLC) integrating price history to identify supports, resistances, and visual trends.
+- **`obtener_upside_analistas`**: Extracts the consensus of institutional analysts, providing the "Target Price" and calculating the expected return percentage (*upside*) vs. the current price.
+- **`obtener_analisis_tecnico`**: Retrieves key indicators (RSI, Moving Averages, MACD) to provide a quantitative reading of market momentum.
+- **`vision_individual_analyst`**: Multimodal capability so Cornel-IA can "see" and analyze external charts or financial terminal screenshots, interpreting visual patterns expertly.
+- **`leer_expectativas_opciones`**: (Beta) Analyzes the options market (Put/Call ratios) to infer where large players are placing their bets regarding future volatility.
 
-![Resumen completo de análisis de Cornel-IA](assets/analisis_completo.png)
+![Complete Cornel-IA analysis summary](assets/analisis_completo.png)
 
 ---
 
 ## 🛠️ Tech Stack
-Un sistema robusto construido con tecnología moderna y eficiente:
-- **Frontend:** Streamlit (con inyección de CSS para UI "Glassmorphism" Premium).
-- **LLM Orchestration:** LiteLLM (Interfae unificada para cualquier modelo).
-- **Base de Datos:** SQLite (Historial y Datos de Mercado) + LanceDB (Vectorial).
-- **Visualización:** Plotly Interactive.
-- **Backend Logic:** Python puro con gestión de estado personalizada.
+A robust system built with modern and efficient technology:
+- **Frontend:** Streamlit (with CSS injection for Premium "Glassmorphism" UI).
+- **LLM Orchestration:** LiteLLM (Unified interface for any model).
+- **Database:** SQLite (History and Market Data) + LanceDB (Vector).
+- **Visualization:** Plotly Interactive.
+- **Backend Logic:** Pure Python with custom state management.
 
 ---
 
-## 💸 Uso 100% Gratuito con OpenRouter
+## 💸 100% Free Usage with OpenRouter
 
-Cornel-IA Tyxe está diseñada para ser accesible. Puedes ejecutarla utilizando modelos **gratuitos** de alto rendimiento a través de OpenRouter.
+Cornel-IA Tyxe is designed to be accessible. You can run her using **free** high-performance models via OpenRouter.
 
-### Pasos para Configuración Gratuita:
+### Steps for Free Setup:
 
-1.  **Obtén tu API Key:**
-    - Ve a [OpenRouter.ai](https://openrouter.ai/).
-    - Regístrate y crea una nueva API Key en las opciones de tu cuenta.
-    - Asegúrate de tener acceso a los modelos gratuitos (Free Tier).
+1.  **Get your API Key:**
+    - Go to [OpenRouter.ai](https://openrouter.ai/).
+    - Sign up and create a new API Key in your account settings.
+    - Make sure you have access to the free models (Free Tier).
 
-2.  **Configura tus Modelos:**
-    Crea o edita el archivo `.env` o modifica `config.py` para usar los siguientes modelos gratuitos y de bajo costo:
+2.  **Configure your Models:**
+    Create or edit the `.env` file, or modify `config.py` to use the following free and low-cost models:
 
     ```bash
     # .env
-    OPENROUTER_API_KEY="tu-api-key-aqui"
+    OPENROUTER_API_KEY="your-api-key-here"
 
-    # Modelo de Chat (Router gratuito que selecciona modelos aleatoriamente según la tarea asignada)
+    # Chat Model (Free router that randomly selects models according to the assigned task)
     DEFAULT_CHAT_MODEL="openrouter/openrouter/free"
 
-    # Modelo de Visión (Gratuito y potente para análisis de imágenes/gráficos)
+    # Vision Model (Free and powerful for image/chart analysis)
     DEFAULT_VISION_MODEL="openrouter/qwen/qwen3-vl-8b-instruct"
 
-    # Embeddings (Costo extremadamen bajo con OpenAI o busca alternativas en HuggingFace)
+    # Embeddings (Extremely low cost with OpenAI or look for alternatives on HuggingFace)
     EMBEDDING_MODEL="openrouter/openai/text-embedding-3-small"
     ```
 
-3.  **Ejecuta el Sistema:**
+3.  **Run the System:**
     ```bash
     pip install -r requirements.txt
     streamlit run app.py
@@ -93,11 +95,11 @@ Cornel-IA Tyxe está diseñada para ser accesible. Puedes ejecutarla utilizando 
 
 ---
 
-## ⚠️ Disclaimer Financiero
+## ⚠️ Financial Disclaimer
 
-> **IMPORTANTE:** Cornel-IA Tyxe es una herramienta de **investigación y educación**. Las proyecciones, gráficos y datos proporcionados por el sistema se basan en fuentes externas y modelos de lenguaje que pueden cometer errores o presentar información desactualizada.
+> **IMPORTANT:** Cornel-IA Tyxe is a **research and educational** tool. The projections, charts, and data provided by the system are based on external sources and language models that may make mistakes or present outdated information.
 >
-> **NO UTILICES** este software como única base para tomar decisiones de inversión con dinero real. El trading y la inversión conllevan riesgos significativos de pérdida de capital. Verifica siempre los datos en fuentes oficiales (Bloomberg, Reuters, Brokers) antes de operar. El creador de este software no se hace responsable de pérdidas financieras derivadas de su uso.
+> **DO NOT USE** this software as the sole basis for making real-money investment decisions. Trading and investing involve a significant risk of capital loss. Always verify data with official sources (Bloomberg, Reuters, Brokers) before trading. The creator of this software is not responsible for financial losses resulting from its use.
 
 ---
-*Desarrollado con 💎 por EconomiaUNMSM*
+*Developed with 💎 by EconomiaUNMSM*
